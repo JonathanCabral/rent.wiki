@@ -3,9 +3,7 @@
 ## Sumário
 1. [Resumo](#1-Resumo)
 2. [Objetivo](#2-Objetivo)
-3. [Papéis](#3-Papéis)
-4. [Histórias de Usuário](#4-Histórias)
-5. [Pareamento](#5-Pareamento)
+3. [Histórias de Usuário](#3-Histórias)
 
 ***
 ## 1. Resumo
@@ -22,7 +20,7 @@
 
 O objetivo dessa Sprint é iniciar o projeto com a implementação do cadastro de usuario e???.
 
-## 4. Sprint Backlog
+## 3. Sprint Backlog
 
 #### **Histórias / Resultado**
 
