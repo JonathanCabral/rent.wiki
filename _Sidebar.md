@@ -7,7 +7,7 @@
 
 ## Sprints
 
-[**_Sprint_ 0**](A Planejar)
+[**_Sprint_ 0**](https://github.com/JonathanCabral/rent/wiki/Sprint-0)
 
 [**_Sprint_ 1**](A Planejar)
 
